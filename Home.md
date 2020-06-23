@@ -1,7 +1,7 @@
 ## Welcome to the REDM wiki!
 此仓库是导入于原始作者hgy413维护的dui界面库：https://gitee.com/hgy413/REDM  
   
-### 单独创建此仓库的目的：
+### 将REDM导入Github仓库的目的：
 * REDM是一个非常优秀的界面库，个人粗略地看了下代码，可能和soui非常早期的版本同根同源
 * REDM设计器完善
 * REDM事件派发灵活
