@@ -13,7 +13,7 @@
 
 ## roadmap
 ### v1.x
-* appveyor ci集成
+- [ ] appveyor ci集成
 * 模态对话框父窗口隐藏问题
 
 ### v2.x
